@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icono.png" width="110" alt="Logo de Papiro">
+<img src="https://raw.githubusercontent.com/Phreih/Papiro/c85629a6c5ab25cb200f72448d23b5de964cfbca/icono.png" width="110" alt="Logo de Papiro">
 
 # Papiro
 
@@ -11,7 +11,7 @@ Hecho con Python y Tkinter · Sin dependencias externas
 </div>
 
 <p align="center">
-  <img src="Captura.png" alt="Captura de Papiro" width="720">
+  <img src="https://raw.githubusercontent.com/Phreih/Papiro/c85629a6c5ab25cb200f72448d23b5de964cfbca/Captura.png" alt="Captura de Papiro" width="720">
 </p>
 
 ## ✨ Características
