@@ -11,7 +11,7 @@ Hecho con Python y Tkinter · Sin dependencias externas
 </div>
 
 <p align="center">
-  <img src="captura.png" alt="Captura de Papiro" width="720">
+  <img src="Screenshot.png" alt="Captura de Papiro" width="720">
 </p>
 
 ## ✨ Características
