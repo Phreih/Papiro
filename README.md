@@ -14,7 +14,7 @@ Hecho con Python y Tkinter · Sin dependencias externas
   <img src="https://raw.githubusercontent.com/Phreih/Papiro/c85629a6c5ab25cb200f72448d23b5de964cfbca/Captura.png" alt="Captura de Papiro" width="720">
 </p>
 
-## ✨ Características
+## Características
 
 - **Pestañas** como en un navegador: `+` para crear y `×` para cerrar.
 - **Tus notas no se pierden**: al cerrar y volver a abrir, todo sigue ahí (con formato), aunque no lo hayas guardado en un archivo.
@@ -28,7 +28,7 @@ Hecho con Python y Tkinter · Sin dependencias externas
   - Zoom
 - **Guardar y abrir** archivos `.papiro` (conservan el formato), `.txt` y `.bloc` (versión anterior).
 
-## 🚀 Uso
+## Uso
 
 Necesitas [Python 3](https://www.python.org/downloads/) (Tkinter ya viene incluido).
 
@@ -38,7 +38,7 @@ cd Papiro
 python papiro.py
 ```
 
-## ⌨️ Atajos
+## Atajos
 
 | Atajo | Acción |
 |---|---|
@@ -50,7 +50,7 @@ python papiro.py
 | `Ctrl + B` / `Ctrl + I` / `Ctrl + U` | Negrita / Cursiva / Subrayado |
 | `Ctrl + Rueda del mouse` | Zoom |
 
-## 📦 Crear el .exe (Windows)
+## Crear el .exe (Windows)
 
 ```bash
 pip install pyinstaller
@@ -59,14 +59,14 @@ python -m PyInstaller --onefile --windowed --name "Papiro" --icon=icono.ico --ad
 
 El ejecutable queda en la carpeta `dist`. Para regenerar el ícono: `pip install pillow` y `python crear_icono.py`.
 
-## 💾 Dónde se guardan los datos
+## Dónde se guardan los datos
 
 En `%APPDATA%\Papiro\`:
 
 - `config.json`: tema y zoom
 - `sesion.json`: pestañas y notas abiertas
 
-## 📁 Estructura
+## Estructura
 
 ```
 Papiro/
@@ -78,6 +78,6 @@ Papiro/
 └── README.md
 ```
 
-## 📄 Licencia
+## Licencia
 
 Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más información.
