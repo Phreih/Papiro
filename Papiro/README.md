@@ -78,6 +78,6 @@ Papiro/
 └── README.md
 ```
 
-## 📄 Licencia
+## Licencia
 
 Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más información.
