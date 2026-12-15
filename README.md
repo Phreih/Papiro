@@ -80,4 +80,4 @@ Papiro/
 
 ## 📄 Licencia
 
-Agrega aquí la licencia que prefieras (por ejemplo, MIT).
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más información.
